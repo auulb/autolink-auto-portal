@@ -3,6 +3,10 @@
 > 一个面向「全栈开发工程师」求职的实战项目：**响应式企业官网 + 产品管理后台 + 数据看板 + CAN 总线监控**。
 > 项目按真实汽车零部件企业（电动拖车钩 / 汽车线束 / 电控产品）的业务场景设计，技术栈与岗位 JD 高度对齐：Vue 3 + TypeScript + Vite + Serverless API + 免费存储。
 
+**在线预览**：<https://autolink-auto-portal.vercel.app>　|　**源码**：<https://github.com/auulb/autolink-auto-portal>
+
+> 后台入口：`/admin`（数据看板、产品管理、资讯管理、CAN 总线监控）
+
 ---
 
 ## 一、项目与岗位匹配度
@@ -20,7 +24,7 @@
 | 规范代码管理、输出开发文档 | TypeScript 严格类型、模块化目录、本 README |
 | 加分：CAN 总线数据采集 / 报文解析 | `CanMonitor.vue` + `/api/can`：报文列表、DBC 信号因子解析、实时曲线、DTC 故障码监测 |
 
-**部署地址**：Vercel（一键部署，见第四节）　**源码**：GitHub 仓库
+**部署地址**：<https://autolink-auto-portal.vercel.app>　**源码**：<https://github.com/auulb/autolink-auto-portal>
 
 ---
 
@@ -66,7 +70,7 @@ git init
 git add .
 git commit -m "feat: AutoLink 全栈汽车电控产品中心"
 git branch -M main
-git remote add origin https://github.com/<你的用户名>/autolink-auto-portal.git
+git remote add origin https://github.com/auulb/autolink-auto-portal.git
 git push -u origin main
 ```
 
@@ -75,7 +79,7 @@ git push -u origin main
 1. 打开 [vercel.com](https://vercel.com) → **Add New… → Project**
 2. 导入刚才的 GitHub 仓库
 3. Framework Preset 选择 **Vite**，Build Command `npm run build`，Output Directory `dist`（通常自动识别）
-4. 点击 **Deploy**，约 1 分钟即可得到 `https://xxx.vercel.app`
+4. 点击 **Deploy**，约 1 分钟即可得到线上地址（本项目已部署：`https://autolink-auto-portal.vercel.app`）
 5. 之后每次 `git push`，Vercel 自动重新部署（这就是简历里可写的「CI/CD 持续部署」）
 
 部署后 `/api/*` Serverless 接口自动生效，前端状态栏会显示「API 服务已连接」，实现真·前后端联调。
@@ -181,7 +185,7 @@ autolink-auto-portal/
 > - 基于 Vue 3 + TypeScript + Vite + Pinia 搭建响应式企业官网与产品管理后台，实现产品、资讯的增删改查与前后台数据同步，适配 PC 与移动端；
 > - 使用 Vercel Serverless Functions 设计并实现 4 组 REST API，完成前后端分离联调；数据层采用 localStorage + Supabase 免费方案，实现零成本持久化；
 > - 基于 ECharts 实现运营数据看板（访问趋势、分类占比、热门排行），并完成 CAN 总线报文采集/DBC 信号解析/DTC 故障监测模块，模拟 500 kbps 实时数据流；
-> - 通过 GitHub + Vercel 实现持续集成与自动部署，项目已上线：https://xxx.vercel.app
+> - 通过 GitHub + Vercel 实现持续集成与自动部署，项目已上线：https://autolink-auto-portal.vercel.app
 
 **面试可能被问到、建议提前准备的知识点**：Vue 3 响应式原理（Proxy/ref/reactive）、Pinia 与 Vuex 区别、RESTful API 设计、localStorage 容量与局限、Serverless 冷启动与无状态特性、ECharts 性能、CAN 帧结构（ID/DLC/数据域）、DBC 信号编码（字节序/因子/偏移）、UDS 诊断服务（0x19/0x22）。
 
