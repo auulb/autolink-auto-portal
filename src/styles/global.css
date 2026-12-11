@@ -1,0 +1,98 @@
+:root {
+  --navy: #0b1f3a;
+  --navy-2: #122c4f;
+  --blue: #1d6fe0;
+  --blue-light: #4a95ff;
+  --cyan: #19b3a6;
+  --orange: #ff8a3d;
+  --bg: #f5f7fb;
+  --text: #1a2434;
+  --muted: #6b7a90;
+  --border: #e3e9f2;
+  --shadow: 0 12px 36px rgba(16, 39, 75, 0.08);
+  --shadow-lg: 0 22px 60px rgba(16, 39, 75, 0.14);
+  --radius: 14px;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #app { margin: 0; padding: 0; min-height: 100%; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  color: var(--text);
+  background: #fff;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.6;
+}
+
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+img { max-width: 100%; display: block; }
+
+.container { width: min(1200px, calc(100% - 48px)); margin: 0 auto; }
+.container-narrow { width: min(860px, calc(100% - 48px)); margin: 0 auto; }
+.section { padding: 88px 0; }
+.section-tint { background: var(--bg); }
+
+.text-muted { color: var(--muted); }
+.gradient-text {
+  background: linear-gradient(120deg, var(--blue-light), var(--cyan));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: var(--blue);
+  text-transform: uppercase;
+}
+.eyebrow::before { content: ''; width: 26px; height: 2px; background: var(--blue); border-radius: 2px; }
+
+.section-title { font-size: clamp(28px, 4vw, 42px); line-height: 1.25; margin: 14px 0 12px; letter-spacing: -0.5px; }
+.section-desc { color: var(--muted); font-size: 16px; max-width: 640px; margin: 0; }
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  padding: 0 24px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 15px;
+  border: 1px solid transparent;
+  transition: all 0.25s ease;
+}
+.btn-primary { background: var(--blue); color: #fff; box-shadow: 0 8px 22px rgba(29, 111, 224, 0.28); }
+.btn-primary:hover { background: #155fc4; transform: translateY(-2px); }
+.btn-ghost { background: rgba(255,255,255,0.08); color: #fff; border-color: rgba(255,255,255,0.35); }
+.btn-ghost:hover { background: rgba(255,255,255,0.16); }
+.btn-outline { background: #fff; color: var(--blue); border-color: var(--blue); }
+.btn-outline:hover { background: var(--blue); color: #fff; }
+
+.card { background: #fff; border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+/* 页面进入动画 */
+.fade-enter-active, .fade-leave-active { transition: opacity 0.25s ease, transform 0.25s ease; }
+.fade-enter-from, .fade-leave-to { opacity: 0; transform: translateY(10px); }
+
+/* Element Plus 主题微调 */
+:root {
+  --el-color-primary: #1d6fe0;
+  --el-border-radius-base: 8px;
+}
+
+.el-button--primary { --el-button-bg-color: var(--blue); --el-button-border-color: var(--blue); }
+
+@media (max-width: 768px) {
+  .container, .container-narrow { width: calc(100% - 32px); }
+  .section { padding: 56px 0; }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "autolink-auto-portal",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AutoLink 汽车电控产品中心 - 响应式官网 + 产品管理后台 + 数据看板 + CAN 总线监控（全栈实战项目）",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "echarts": "^5.5.1",
+    "element-plus": "^2.7.8",
+    "pinia": "^2.2.6",
+    "vue": "^3.5.13",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3",
+    "vue-tsc": "^2.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
