@@ -1,4 +1,4 @@
-import { products, type Product } from './_data'
+import { products, type Product } from './_data.js'
 
 /** 产品接口：列表 / 详情 / 新增 / 更新 / 删除（内存数据源，生产请接 Supabase） */
 export default function handler(req: any, res: any) {

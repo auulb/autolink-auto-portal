@@ -1,4 +1,4 @@
-import { products, news } from './_data'
+import { products, news } from './_data.js'
 
 /** 数据看板接口：聚合 KPI、访问趋势、分类占比、热门产品等 */
 export default function handler(req: any, res: any) {

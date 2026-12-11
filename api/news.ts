@@ -1,4 +1,4 @@
-import { news, type NewsItem } from './_data'
+import { news, type NewsItem } from './_data.js'
 
 /** 资讯接口：列表 / 详情 / 新增 / 更新 / 删除 */
 export default function handler(req: any, res: any) {

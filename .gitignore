@@ -12,3 +12,5 @@ npm-debug.log*
 !.vscode/extensions.json
 .idea
 coverage
+
+.vercel
